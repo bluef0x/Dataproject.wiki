@@ -4,4 +4,14 @@ Week 2 - Day 1
 De twitterload functie en de filter functie geschreven in python.
 
 Week 2 - Day 2 
-De sentiment functie geschreven, load functie herschreven om meerdere files in te laden. De data blijkt te groot te zijn om met os.path.walk in te laden, aangezien het 4/5gb aan memory op eist. Load functie herschrijven om per 5 twitterfiles in te laden en te runnen. Functie geschreven die het gemiddelde aan de ingeladen data berekend en schrijft naar regel in de outputfile (csv).
+De sentiment functie geschreven, load functie herschreven om meerdere files in te laden. De data blijkt te groot te zijn om met os.path.walk in te laden, aangezien het 4/5gb aan geheugen op eist. Load functie herschrijven om per 5 twitterfiles in te laden en te runnen. Functie geschreven die het gemiddelde aan de ingeladen data berekend en schrijft naar regel in de outputfile (csv).
+
+Week 2 - Day 3 
+Codereview met Bobby. Naar voren gekomen punten; commenten, data quality laten zien.
+Functies geschreven die n files inlaad per keer zodat het geheugen niet overbelast wordt.
+
+week 2 - Day 4 
+Statische grafiek gemaakt die als basis voor het dashboard.
+
+Week 2 - Day 5 
+Presentatie gegeven. Hieruit blijkt dat een grafiek voor het bepalen van data quality is ook interresant.
