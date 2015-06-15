@@ -10,8 +10,11 @@ Week 2 - Day 3
 Codereview met Bobby. Naar voren gekomen punten; commenten, data quality laten zien.
 Functies geschreven die n files inlaad per keer zodat het geheugen niet overbelast wordt.
 
-week 2 - Day 4 
+Week 2 - Day 4 
 Statische grafiek gemaakt die als basis voor het dashboard.
+
+Week 3 - Day 1 
+Weekend: grafiek op juiste plek gezet en responsive gemaakt.
 
 Week 2 - Day 5 
 Presentatie gegeven. Hieruit blijkt dat een grafiek voor het bepalen van data quality is ook interresant.
