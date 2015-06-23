@@ -13,8 +13,27 @@ Functies geschreven die n files inlaad per keer zodat het geheugen niet overbela
 Week 2 - Day 4 
 Statische grafiek gemaakt die als basis voor het dashboard.
 
+Week 2 - Day 5 
+Presentatie gegeven. Hieruit blijkt dat een grafiek voor het bepalen van data quality is ook interresant.
+
 Week 3 - Day 1 
 Weekend: grafiek op juiste plek gezet en responsive gemaakt.
 
-Week 2 - Day 5 
-Presentatie gegeven. Hieruit blijkt dat een grafiek voor het bepalen van data quality is ook interresant.
+Week 3 - Day 2
+Data samengevoegd. Scatterplot gemaakt.
+
+Week 3 - Day 3
+Uit Codereview blijkt dat sommige variabelen geen logische naam bevatten.
+Linechart gemaakt met 2 lijnen die via een transition veranderen doordat de gebruiker een datum kan selecteren.
+
+Week 3 - Day 4 
+Piechart, dynamische histogram gebouwd. Tevens info tabellen gemaakt die de geselecteerde datum en extra informatie weergen.
+
+Week 3 - Day 5
+Presentatie waaruit bleek dat een piechart geen goed gebruik is van de ruimte en assen duidelijk gelabeld moet zijn. Daarnaast moet de visualisatie gebruiksvriendelijk worden gemaakt door aan te geven wat elke grafiek en informatie betekent. 
+
+Week 4 - Day 1
+Weekend: De site uitgebreid met home en about page.
+
+Week 3 - Day 1 
+
