@@ -41,6 +41,7 @@ Code geschreven die twee functies implementeert in het bovengenoemde object dat 
 
 Week 4 - Day 3 
 Nieuwe data (Google) transformeren met python script. Bijwerken grafieken. Aan de Piechart legenda een percentage meegeven. Volume per dag in informatieblok inladen.
+Codereview met thomas waaruit bleek dat !== gebruikt moest worden i.p.v. != en dat de structuur goed zit in mijn code.
 
 Week 4 - Day 4
 Schrijven verslag 
