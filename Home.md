@@ -34,6 +34,14 @@ Presentatie waaruit bleek dat een piechart geen goed gebruik is van de ruimte en
 
 Week 4 - Day 1
 Weekend: De site uitgebreid met home en about page.
+De knoppen voor het selecteren van data verplaats op een meer user friendly plek. Tevens code geschreven voor javascript die voor elke dag een eigen object maakt. Assen mooi maken
 
-Week 3 - Day 1 
+Week 4 - Day 2 
+Code geschreven die twee functies implementeert in het bovengenoemde object dat alle losse dag objecten bevat. Wanneer de functies gebruikt worden kan met gemak dag data worden geselecteerd.
+
+Week 4 - Day 3 
+Nieuwe data (Google) transformeren met python script. Bijwerken grafieken. Aan de Piechart legenda een percentage meegeven. Volume per dag in informatieblok inladen.
+
+Week 4 - Day 4
+Schrijven verslag 
 
